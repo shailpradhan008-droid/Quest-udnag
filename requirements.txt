@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+pillow
+pytesseract
+sentence-transformers
+torch
+rapidfuzz
+pandas
+numpy
