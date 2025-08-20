@@ -1,7 +1,7 @@
 streamlit
 pdfplumber
 pillow
-pytesseract
+easyocr
 sentence-transformers
 torch
 rapidfuzz
